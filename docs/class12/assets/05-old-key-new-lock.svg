@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 220" width="960" height="220" role="img" aria-labelledby="t">
+  <title id="t">The old password is still on the page in Git history, but the database lock was changed, so the old key is refused. Only the new key from .env opens the database.</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .k{font-size:13px;font-weight:700;letter-spacing:.08em;fill:#00709a}
+    .b{font-size:15px;font-weight:700}
+    .c{font-size:13px;fill:#45647c}
+  </style>
+  <rect x="1" y="1" width="958" height="218" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+  <text x="40" y="38" class="k">YOU CANNOT TAKE A SECRET BACK. YOU CAN ONLY CHANGE THE LOCK.</text>
+
+  <!-- old key, from the page in history -->
+  <rect x="40" y="60" width="150" height="100" rx="6" fill="#fff" stroke="#b3261e" stroke-width="2.5"/>
+  <text x="54" y="84" class="c m">2 Sept · 9f1e9fe</text>
+  <g stroke="#9a5600" stroke-width="5" fill="none" stroke-linecap="round">
+    <circle cx="80" cy="120" r="12"/><path d="M92 120 H150 M130 120 V133 M143 120 V131"/>
+  </g>
+  <text x="115" y="184" text-anchor="middle" class="b">old key</text>
+  <text x="115" y="202" text-anchor="middle" class="c">still on the page</text>
+
+  <!-- old key is refused -->
+  <path d="M204 110 H318" stroke="#b3261e" stroke-width="3" stroke-dasharray="8 7" stroke-linecap="round"/>
+  <circle cx="340" cy="110" r="18" fill="#fde8e7" stroke="#b3261e" stroke-width="3"/>
+  <path d="M332 102 L348 118 M348 102 L332 118" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/>
+  <text x="340" y="150" text-anchor="middle" class="b" style="fill:#b3261e">refused</text>
+
+  <!-- the database with its new lock -->
+  <g transform="translate(420,52)">
+    <path d="M0 20 V96 a60 16 0 0 0 120 0 V20" fill="#fff" stroke="#0a1c2e" stroke-width="2.5"/>
+    <ellipse cx="60" cy="20" rx="60" ry="16" fill="#e3f3fb" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M47 62 V54 a13 13 0 0 1 26 0 V62" fill="none" stroke="#0a1c2e" stroke-width="4"/>
+    <rect x="39" y="62" width="42" height="32" rx="5" fill="#17734a"/>
+    <circle cx="60" cy="75" r="4.5" fill="#fff"/><path d="M60 77 V86" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <text x="480" y="184" text-anchor="middle" class="b">database</text>
+  <text x="480" y="202" text-anchor="middle" class="c">new lock · <tspan class="m">ALTER USER</tspan></text>
+
+  <!-- new key opens -->
+  <circle cx="620" cy="110" r="18" fill="#e2f5ec" stroke="#17734a" stroke-width="3"/>
+  <path d="M611 111 L618 119 L630 103" fill="none" stroke="#17734a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="620" y="150" text-anchor="middle" class="b" style="fill:#17734a">opens</text>
+  <path d="M642 110 H756 M650 102 L642 110 L650 118" stroke="#17734a" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <rect x="770" y="60" width="150" height="100" rx="6" fill="#e2f5ec" stroke="#17734a" stroke-width="2.5"/>
+  <text x="784" y="84" class="c m" style="fill:#17734a">.env</text>
+  <g stroke="#17734a" stroke-width="5" fill="none" stroke-linecap="round">
+    <circle cx="890" cy="120" r="12"/><path d="M878 120 H820 M840 120 V133 M827 120 V131"/>
+  </g>
+  <text x="845" y="184" text-anchor="middle" class="b">new key</text>
+  <text x="845" y="202" text-anchor="middle" class="c">never in Git</text>
+</svg>

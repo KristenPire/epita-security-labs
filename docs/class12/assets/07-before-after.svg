@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-labelledby="t">
+  <title id="t">Before the fix the app runs as root, holds two open files with passwords, and its container can reach the Docker engine and the project folder on your laptop: one bug gives Eve everything. After the fix the app runs as notesapp with one log file and no way out of the container: one bug gives Eve one small user, locked inside the container.</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .k{font-size:14px;font-weight:700;letter-spacing:.08em}
+    .h{font-size:12px;font-weight:700;letter-spacing:.06em;fill:#45647c}
+    .f{font-size:12.5px}
+    .c{font-size:12.5px;fill:#45647c}
+    .b{font-size:15px;font-weight:700}
+    .pill{font-size:14px;font-weight:700;fill:#fff;text-anchor:middle}
+  </style>
+  <defs>
+    <g id="doc">
+      <path d="M0 0 H16 L22 6 V28 H0 Z" fill="#fff" stroke="#0a1c2e" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M5 12 H17 M5 18 H17 M5 23 H12" stroke="#45647c" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+    <g id="eve">
+      <path d="M30 0 C8 0 0 22 0 44 V70 H60 V44 C60 22 52 0 30 0 Z" fill="#022a42"/>
+      <ellipse cx="30" cy="38" rx="20" ry="22" fill="#0a1a2e"/>
+      <circle cx="30" cy="33" r="10" fill="#fff"/>
+      <circle cx="30" cy="33" r="4.5" fill="#0a1c2e"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="958" height="438" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+
+  <!-- ===================== BEFORE ===================== -->
+  <rect x="20" y="18" width="450" height="404" rx="12" fill="#fff" stroke="#b3261e" stroke-width="2"/>
+  <circle cx="48" cy="44" r="12" fill="#fde8e7" stroke="#b3261e" stroke-width="2.5"/>
+  <path d="M43 39 L53 49 M53 39 L43 49" stroke="#b3261e" stroke-width="3" stroke-linecap="round"/>
+  <text x="70" y="49" class="k" style="fill:#b3261e">BEFORE</text>
+
+  <rect x="35" y="68" width="420" height="246" rx="10" fill="none" stroke="#45647c" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="49" y="89" class="h">YOUR LAPTOP</text>
+
+  <!-- container -->
+  <rect x="50" y="100" width="180" height="200" rx="8" fill="#f3f7fa" stroke="#0a1c2e" stroke-width="2.5"/>
+  <text x="62" y="120" class="h">CONTAINER · web</text>
+  <text x="62" y="143" class="c">the app runs as</text>
+  <rect x="62" y="150" width="60" height="26" rx="13" fill="#b3261e"/>
+  <text x="92" y="168" class="pill m">root</text>
+  <!-- the giant key ring -->
+  <g transform="translate(146,138)" fill="none" stroke="#9a5600" stroke-width="3" stroke-linecap="round">
+    <circle cx="30" cy="14" r="12"/>
+    <path d="M19 23 L8 44 M8 44 L13 47"/>
+    <path d="M25 26 L20 50 M20 50 L26 51"/>
+    <path d="M30 27 V52 M30 52 H36"/>
+    <path d="M35 26 L41 50 M41 50 L47 48"/>
+    <path d="M41 23 L53 43 M53 43 L58 40"/>
+  </g>
+  <use href="#doc" x="62" y="206"/><text x="92" y="218" class="f m">config.env</text><text x="92" y="233" class="c" style="fill:#b3261e">open to all</text>
+  <use href="#doc" x="62" y="254"/><text x="92" y="266" class="f m">users_backup.sql</text><text x="92" y="281" class="c" style="fill:#b3261e">open to all</text>
+
+  <!-- docker engine -->
+  <rect x="320" y="100" width="120" height="88" rx="8" fill="#fff1dc" stroke="#9a5600" stroke-width="2.5"/>
+  <text x="380" y="128" text-anchor="middle" class="b">Docker</text>
+  <text x="380" y="147" text-anchor="middle" class="b">engine</text>
+  <text x="380" y="172" text-anchor="middle" class="c">the control room</text>
+  <!-- project folder -->
+  <rect x="320" y="212" width="120" height="88" rx="8" fill="#fff1dc" stroke="#9a5600" stroke-width="2.5"/>
+  <g transform="translate(362,224)"><path d="M0 6 H13 L17 11 H36 V34 H0 Z" fill="#fff" stroke="#0a1c2e" stroke-width="2" stroke-linejoin="round"/></g>
+  <text x="380" y="282" text-anchor="middle" class="c">your project folder</text>
+
+  <!-- the two tunnels -->
+  <g stroke="#9a5600" stroke-width="7" stroke-linecap="round">
+    <path d="M232 144 H316"/>
+    <path d="M232 256 H316"/>
+  </g>
+  <text x="274" y="134" text-anchor="middle" class="f m" style="font-weight:700;fill:#9a5600;font-size:11.5px">docker.sock</text>
+  <text x="274" y="246" text-anchor="middle" class="f m" style="font-weight:700;fill:#9a5600;font-size:11.5px">/host</text>
+
+  <!-- Eve, happy -->
+  <g transform="translate(40,332)"><use href="#eve"/><path d="M20 51 Q30 60 40 51" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/></g>
+  <text x="116" y="362" class="b">One bug, and Eve gets</text>
+  <text x="116" y="384" class="b" style="fill:#b3261e">everything: files, Docker, laptop.</text>
+
+  <!-- ===================== AFTER ===================== -->
+  <rect x="490" y="18" width="450" height="404" rx="12" fill="#fff" stroke="#17734a" stroke-width="2"/>
+  <circle cx="518" cy="44" r="12" fill="#e2f5ec" stroke="#17734a" stroke-width="2.5"/>
+  <path d="M512 45 L516 50 L524 39" fill="none" stroke="#17734a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="540" y="49" class="k" style="fill:#17734a">AFTER</text>
+
+  <rect x="505" y="68" width="420" height="246" rx="10" fill="none" stroke="#45647c" stroke-width="2" stroke-dasharray="7 6"/>
+  <text x="519" y="89" class="h">YOUR LAPTOP</text>
+
+  <rect x="520" y="100" width="180" height="200" rx="8" fill="#f3f7fa" stroke="#0a1c2e" stroke-width="2.5"/>
+  <text x="532" y="120" class="h">CONTAINER · web</text>
+  <text x="532" y="143" class="c">the app runs as</text>
+  <rect x="532" y="150" width="92" height="26" rx="13" fill="#17734a"/>
+  <text x="578" y="168" class="pill m">notesapp</text>
+  <!-- one small key -->
+  <g transform="translate(646,140)" fill="none" stroke="#17734a" stroke-width="3" stroke-linecap="round">
+    <circle cx="14" cy="12" r="9"/><path d="M14 21 V48 M14 48 H22 M14 40 H20"/>
+  </g>
+  <use href="#doc" x="532" y="230"/><text x="562" y="242" class="f m">app.log</text><text x="562" y="257" class="c" style="fill:#17734a">owner only</text>
+
+  <!-- the rest of the laptop: out of reach -->
+  <rect x="790" y="100" width="120" height="88" rx="8" fill="#f3f7fa" stroke="#c6d8e5" stroke-width="2"/>
+  <text x="850" y="128" text-anchor="middle" class="b" style="fill:#45647c">Docker</text>
+  <text x="850" y="147" text-anchor="middle" class="b" style="fill:#45647c">engine</text>
+  <text x="850" y="172" text-anchor="middle" class="c">out of reach</text>
+  <rect x="790" y="212" width="120" height="88" rx="8" fill="#f3f7fa" stroke="#c6d8e5" stroke-width="2"/>
+  <g transform="translate(832,224)"><path d="M0 6 H13 L17 11 H36 V34 H0 Z" fill="#fff" stroke="#45647c" stroke-width="2" stroke-linejoin="round"/></g>
+  <text x="850" y="282" text-anchor="middle" class="c">out of reach</text>
+
+  <!-- the wall where the tunnels were -->
+  <g stroke="#17734a" stroke-width="5" stroke-linecap="round">
+    <path d="M745 108 V292"/>
+  </g>
+  <text x="745" y="204" text-anchor="middle" class="f" transform="rotate(-90 745 204)" dy="-10" style="font-weight:700;fill:#17734a">no tunnel</text>
+
+  <!-- Eve, blocked -->
+  <g transform="translate(510,332)"><use href="#eve"/>
+    <path d="M21 24 L39 42 M39 24 L21 42" stroke="#b3261e" stroke-width="3.5" stroke-linecap="round"/>
+    <path d="M20 57 Q30 49 40 57" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <text x="586" y="362" class="b">One bug, and Eve gets</text>
+  <text x="586" y="384" class="b" style="fill:#17734a">one small user, inside the container.</text>
+</svg>

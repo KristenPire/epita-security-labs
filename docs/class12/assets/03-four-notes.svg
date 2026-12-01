@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 270" width="960" height="270" role="img" aria-labelledby="t">
+  <title id="t">Today the same database password is written on four lines in three files: docker-compose.yml lines 7 and 25, web/Dockerfile line 17, web/app.py line 28. It was moved, never changed.</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .k{font-size:13px;font-weight:700;letter-spacing:.08em;fill:#00709a}
+    .f{font-size:15px;font-weight:700}
+    .l{font-size:14px;font-weight:700}
+    .c{font-size:14px;fill:#45647c}
+  </style>
+  <defs>
+    <g id="note">
+      <rect x="0" y="0" width="92" height="58" rx="3" fill="#ffe98a" stroke="#9a5600" stroke-width="1.5"/>
+      <g stroke="#9a5600" stroke-width="3" fill="none" stroke-linecap="round">
+        <circle cx="32" cy="18" r="6"/><path d="M38 18 H60 M51 18 V24 M57 18 V23"/>
+      </g>
+    </g>
+    <g id="file">
+      <path d="M0 0 H212 L240 28 V150 H0 Z" fill="#fff" stroke="#c6d8e5" stroke-width="2" stroke-linejoin="round"/>
+      <path d="M212 0 V28 H240" fill="#e6f0f6" stroke="#c6d8e5" stroke-width="2" stroke-linejoin="round"/>
+    </g>
+  </defs>
+  <rect x="1" y="1" width="958" height="268" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+  <text x="40" y="38" class="k">TODAY: THE SAME PASSWORD · 4 LINES · 3 FILES</text>
+
+  <!-- docker-compose.yml: two notes -->
+  <use href="#file" x="40" y="58"/>
+  <text x="56" y="88" class="f m">docker-compose.yml</text>
+  <g transform="translate(58,112) rotate(-4 46 29)"><use href="#note"/><text x="46" y="46" text-anchor="middle" class="l">line 7</text></g>
+  <g transform="translate(166,118) rotate(3 46 29)"><use href="#note"/><text x="46" y="46" text-anchor="middle" class="l">line 25</text></g>
+
+  <!-- web/Dockerfile: one note -->
+  <use href="#file" x="360" y="58"/>
+  <text x="376" y="88" class="f m">web/Dockerfile</text>
+  <g transform="translate(434,114) rotate(3 46 29)"><use href="#note"/><text x="46" y="46" text-anchor="middle" class="l">line 17</text></g>
+
+  <!-- web/app.py: one note -->
+  <use href="#file" x="680" y="58"/>
+  <text x="696" y="88" class="f m">web/app.py</text>
+  <g transform="translate(754,114) rotate(-3 46 29)"><use href="#note"/><text x="46" y="46" text-anchor="middle" class="l">line 28</text></g>
+
+  <text x="480" y="244" text-anchor="middle" class="c"><tspan class="m" style="font-weight:700;fill:#9a5600">notesapp_pg_pw_2024</tspan>  —  <tspan style="font-weight:700;fill:#0a1c2e">moved, never changed.</tspan></text>
+</svg>

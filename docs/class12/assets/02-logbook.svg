@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 370" width="960" height="370" role="img" aria-labelledby="t">
+  <title id="t">Git is a logbook where you can only add pages. The page from 2 September with the secrets is still there after the page from 9 September that says deleted. Every clone is a full copy.</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .k{font-size:13px;font-weight:700;letter-spacing:.08em;fill:#00709a}
+    .d{font-size:18px;font-weight:700}
+    .c{font-size:13px;fill:#45647c}
+    .b{font-size:14px;font-weight:700}
+  </style>
+  <rect x="1" y="1" width="958" height="368" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+  <text x="40" y="38" class="k">GIT = A LOGBOOK. YOU CAN ONLY ADD PAGES.</text>
+
+  <!-- binding line: the pages are bound together -->
+  <path d="M40 72 H720" stroke="#0a1c2e" stroke-width="6" stroke-linecap="round"/>
+
+  <!-- arrows page to page -->
+  <g stroke="#00a8e3" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M246 165 H272 M264 157 L272 165 L264 173"/>
+    <path d="M486 165 H512 M504 157 L512 165 L504 173"/>
+  </g>
+
+  <!-- page 1: 2 Sept, the secrets go in -->
+  <rect x="40" y="72" width="200" height="190" rx="6" fill="#fff" stroke="#b3261e" stroke-width="2.5"/>
+  <text x="56" y="102" class="d">2 Sept</text>
+  <text x="56" y="122" class="c m">commit 9f1e9fe</text>
+  <text x="56" y="150" class="b m" style="fill:#17734a">+ web/config.py</text>
+  <g transform="rotate(-3 140 205)">
+    <rect x="62" y="166" width="156" height="78" rx="3" fill="#ffe98a" stroke="#9a5600" stroke-width="1.5"/>
+    <g stroke="#9a5600" stroke-width="3" fill="none" stroke-linecap="round">
+      <circle cx="82" cy="186" r="6"/><path d="M88 186 H106 M99 186 V192 M104 186 V191"/>
+      <circle cx="82" cy="206" r="6"/><path d="M88 206 H106 M99 206 V212 M104 206 V211"/>
+      <circle cx="82" cy="226" r="6"/><path d="M88 226 H106 M99 226 V232 M104 226 V231"/>
+    </g>
+    <text x="116" y="191" class="c" style="fill:#0a1c2e">DB password</text>
+    <text x="116" y="211" class="c" style="fill:#0a1c2e">JWT secret</text>
+    <text x="116" y="231" class="c" style="fill:#0a1c2e">session key</text>
+  </g>
+
+  <!-- page 2: 9 Sept, a new page that says "deleted" -->
+  <rect x="280" y="72" width="200" height="190" rx="6" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+  <text x="296" y="102" class="d">9 Sept</text>
+  <text x="296" y="122" class="c m">commit aac1eb6</text>
+  <text x="296" y="150" class="b m" style="fill:#b3261e">− web/config.py</text>
+  <g transform="translate(352,166)" stroke="#45647c" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 16 H52 M20 16 V8 H36 V16"/>
+    <path d="M9 16 L13 66 H43 L47 16"/>
+    <path d="M22 28 V54 M34 28 V54"/>
+  </g>
+  <text x="380" y="252" text-anchor="middle" class="c">a new page: “deleted”</text>
+
+  <!-- page 3: today -->
+  <rect x="520" y="72" width="200" height="190" rx="6" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+  <text x="536" y="102" class="d">Today</text>
+  <text x="536" y="122" class="c">your folder</text>
+  <rect x="582" y="146" width="76" height="76" rx="4" fill="none" stroke="#45647c" stroke-width="2" stroke-dasharray="6 5"/>
+  <text x="620" y="189" text-anchor="middle" class="c m">config.py</text>
+  <text x="620" y="246" text-anchor="middle" class="c">the file is not here</text>
+
+  <!-- the command that opens the old page -->
+  <path d="M140 304 V272 M132 280 L140 272 L148 280" stroke="#b3261e" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="40" y="304" width="390" height="42" rx="8" fill="#0a1c2e"/>
+  <text x="56" y="330" class="m" style="font-size:14px;fill:#eaf6fc">$ git show 9f1e9fe:web/config.py</text>
+  <text x="446" y="322" class="b">The old page opens.</text>
+  <text x="446" y="342" class="c">Nothing was erased.</text>
+
+  <!-- Eve and her copy -->
+  <path d="M740 72 V346" stroke="#c6d8e5" stroke-width="2" stroke-dasharray="4 6"/>
+  <g transform="translate(811,84) scale(1.3)">
+    <path d="M30 0 C8 0 0 22 0 44 V70 H60 V44 C60 22 52 0 30 0 Z" fill="#022a42"/>
+    <ellipse cx="30" cy="38" rx="20" ry="22" fill="#0a1a2e"/>
+    <circle cx="30" cy="33" r="10" fill="#fff"/>
+    <circle cx="30" cy="33" r="4.5" fill="#0a1c2e"/>
+    <path d="M20 51 Q30 60 40 51" stroke="#fff" stroke-width="2.5" fill="none" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(815,188)">
+    <rect x="8" y="8" width="62" height="44" rx="4" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+    <rect x="4" y="4" width="62" height="44" rx="4" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+    <rect x="0" y="0" width="62" height="44" rx="4" fill="#fff" stroke="#b3261e" stroke-width="2.5"/>
+    <path d="M10 0 V44" stroke="#0a1c2e" stroke-width="3"/>
+    <path d="M20 14 H52 M20 23 H52 M20 32 H42" stroke="#45647c" stroke-width="2" stroke-linecap="round"/>
+  </g>
+  <text x="850" y="272" text-anchor="middle" class="b">Every clone is</text>
+  <text x="850" y="291" text-anchor="middle" class="b">a full copy.</text>
+  <text x="850" y="314" text-anchor="middle" class="c">All the pages,</text>
+  <text x="850" y="332" text-anchor="middle" class="c">the old ones too.</text>
+</svg>

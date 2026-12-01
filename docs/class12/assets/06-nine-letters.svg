@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" width="960" height="330" role="img" aria-labelledby="t">
+  <title id="t">How to read the ten characters of ls -l. The first is the file type. Characters 2 to 4 are for the owner, 5 to 7 for the group, 8 to 10 for everyone else. Before the fix, config.env is rw-rw-rw-: everyone can read and change it. After the fix, app.log is rw-r-----: only the owner writes, everyone else gets nothing.</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+    .k{font-size:13px;font-weight:700;letter-spacing:.08em}
+    .ch{font-size:28px;font-weight:700;text-anchor:middle}
+    .g{font-size:13px;font-weight:700;text-anchor:middle}
+    .c{font-size:13px;fill:#45647c}
+    .b{font-size:16px;font-weight:700}
+  </style>
+  <defs>
+    <g id="person"><circle cx="8" cy="6" r="5"/><path d="M0 24 a8 9 0 0 1 16 0 Z"/></g>
+  </defs>
+  <rect x="1" y="1" width="958" height="328" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+
+  <!-- ============ BEFORE ============ -->
+  <text x="40" y="38" class="k" style="fill:#b3261e">BEFORE · <tspan class="m">/app/config.env</tspan></text>
+  <g class="m">
+    <rect x="40" y="50" width="44" height="52" rx="6" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+    <text x="62" y="86" class="ch" style="fill:#45647c">-</text>
+    <!-- owner -->
+    <g fill="#e3f3fb" stroke="#00709a" stroke-width="2">
+      <rect x="100" y="50" width="44" height="52" rx="6"/><rect x="148" y="50" width="44" height="52" rx="6"/><rect x="196" y="50" width="44" height="52" rx="6"/>
+    </g>
+    <text x="122" y="86" class="ch">r</text><text x="170" y="86" class="ch">w</text><text x="218" y="86" class="ch" style="fill:#45647c">-</text>
+    <!-- group -->
+    <g fill="#e3f3fb" stroke="#00709a" stroke-width="2">
+      <rect x="256" y="50" width="44" height="52" rx="6"/><rect x="304" y="50" width="44" height="52" rx="6"/><rect x="352" y="50" width="44" height="52" rx="6"/>
+    </g>
+    <text x="278" y="86" class="ch">r</text><text x="326" y="86" class="ch">w</text><text x="374" y="86" class="ch" style="fill:#45647c">-</text>
+    <!-- everyone else: the problem -->
+    <g fill="#fde8e7" stroke="#b3261e" stroke-width="2.5">
+      <rect x="412" y="50" width="44" height="52" rx="6"/><rect x="460" y="50" width="44" height="52" rx="6"/><rect x="508" y="50" width="44" height="52" rx="6"/>
+    </g>
+    <text x="434" y="86" class="ch" style="fill:#b3261e">r</text><text x="482" y="86" class="ch" style="fill:#b3261e">w</text><text x="530" y="86" class="ch" style="fill:#45647c">-</text>
+  </g>
+  <!-- who is who -->
+  <text x="62" y="124" class="g" style="fill:#45647c">file</text>
+  <use href="#person" x="118" y="110" fill="#00709a"/><text x="184" y="128" class="g">owner</text>
+  <g fill="#00709a"><use href="#person" x="266" y="110"/><use href="#person" x="280" y="110"/></g><text x="346" y="128" class="g">group</text>
+  <g fill="#b3261e"><use href="#person" x="414" y="110"/><use href="#person" x="428" y="110"/><use href="#person" x="442" y="110"/></g><text x="512" y="128" class="g" style="fill:#b3261e">everyone else</text>
+  <!-- verdict -->
+  <circle cx="606" cy="76" r="16" fill="#fde8e7" stroke="#b3261e" stroke-width="3"/>
+  <path d="M599 69 L613 83 M613 69 L599 83" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/>
+  <text x="634" y="72" class="b">Anyone in the container</text>
+  <text x="634" y="93" class="b">can read <tspan style="fill:#b3261e">and change</tspan> it.</text>
+
+  <path d="M40 152 H920" stroke="#c6d8e5" stroke-width="2" stroke-dasharray="4 6"/>
+
+  <!-- ============ AFTER ============ -->
+  <text x="40" y="184" class="k" style="fill:#17734a">AFTER · <tspan class="m">/var/log/notesapp/app.log</tspan></text>
+  <g class="m">
+    <rect x="40" y="196" width="44" height="52" rx="6" fill="#fff" stroke="#c6d8e5" stroke-width="2"/>
+    <text x="62" y="232" class="ch" style="fill:#45647c">-</text>
+    <g fill="#e3f3fb" stroke="#00709a" stroke-width="2">
+      <rect x="100" y="196" width="44" height="52" rx="6"/><rect x="148" y="196" width="44" height="52" rx="6"/><rect x="196" y="196" width="44" height="52" rx="6"/>
+    </g>
+    <text x="122" y="232" class="ch">r</text><text x="170" y="232" class="ch">w</text><text x="218" y="232" class="ch" style="fill:#45647c">-</text>
+    <g fill="#e3f3fb" stroke="#00709a" stroke-width="2">
+      <rect x="256" y="196" width="44" height="52" rx="6"/><rect x="304" y="196" width="44" height="52" rx="6"/><rect x="352" y="196" width="44" height="52" rx="6"/>
+    </g>
+    <text x="278" y="232" class="ch">r</text><text x="326" y="232" class="ch" style="fill:#45647c">-</text><text x="374" y="232" class="ch" style="fill:#45647c">-</text>
+    <g fill="#e2f5ec" stroke="#17734a" stroke-width="2.5">
+      <rect x="412" y="196" width="44" height="52" rx="6"/><rect x="460" y="196" width="44" height="52" rx="6"/><rect x="508" y="196" width="44" height="52" rx="6"/>
+    </g>
+    <text x="434" y="232" class="ch" style="fill:#45647c">-</text><text x="482" y="232" class="ch" style="fill:#45647c">-</text><text x="530" y="232" class="ch" style="fill:#45647c">-</text>
+  </g>
+  <text x="170" y="270" class="g">owner: read + write</text>
+  <text x="326" y="270" class="g">group: read</text>
+  <text x="482" y="270" class="g" style="fill:#17734a">everyone else: nothing</text>
+  <circle cx="606" cy="222" r="16" fill="#e2f5ec" stroke="#17734a" stroke-width="3"/>
+  <path d="M598 223 L604 230 L615 215" fill="none" stroke="#17734a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="634" y="218" class="b">Only the owner writes.</text>
+  <text x="634" y="239" class="b">The crowd gets nothing.</text>
+
+  <text x="40" y="308" class="c"><tspan class="m" style="font-weight:700;fill:#0a1c2e">r</tspan> = read   ·   <tspan class="m" style="font-weight:700;fill:#0a1c2e">w</tspan> = write   ·   <tspan class="m" style="font-weight:700;fill:#0a1c2e">x</tspan> = run   ·   <tspan class="m" style="font-weight:700;fill:#0a1c2e">-</tspan> = not allowed</text>
+</svg>

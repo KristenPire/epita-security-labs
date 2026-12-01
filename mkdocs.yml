@@ -60,4 +60,6 @@ nav:
       - "Lab — Your words run in someone's browser": class10/stored-xss.md
   - "Class 11 — CSRF":
       - "Lab — Requests you never meant to send": class11/csrf.md
+  - "Class 12 — Secrets, permissions & Docker":
+      - "Lab — Change the locks, take back the keys": class12/secrets-permissions-docker.md
   - "Project 2 — Password manager": project2.md

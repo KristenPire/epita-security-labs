@@ -16,3 +16,4 @@ speaker notes. Labs for each class are in the left menu.
 | 9 | Injection (SQL & command) | [PDF](decks/class9-injection.pdf){:download} |
 | 10 | Stored XSS | [PDF](decks/class10-stored-xss.pdf){:download} |
 | 11 | CSRF (cross-site request forgery) | [PDF](decks/class11-csrf.pdf){:download} |
+| 12 | Secrets, permissions & Docker | [PDF](decks/class12-secrets-permissions-docker.pdf){:download} |

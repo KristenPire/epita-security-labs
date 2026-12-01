@@ -5,6 +5,8 @@ Then find out **who the app really is** inside its container, and what it can re
 both: **change the locks** (new secrets, kept out of Git) and **take back the keys** (no root, no
 loose files, no Docker socket). About 30 minutes, with your pair.
 
+[![The hour in four steps: find what Git remembers, change the locks, take back the keys, prove it](assets/01-the-hour.svg)](assets/01-the-hour.svg){ title="Open the picture in full size" }
+
 For six classes you closed doors so Eve cannot get in. Today's question is different:
 **if one bug gets through anyway, how much does Eve get?** Three flaws, one answer:
 **secret in Git history (#12), loose Linux permissions (#6), insecure container (#13).**
@@ -69,6 +71,8 @@ git show 9f1e9fe:web/config.py
     You can read all three secrets: the database password `notesapp_pg_pw_2024`, the JWT secret
     `s3cr3t`, and the session key `dev-session-key`. Deleting the file did not delete the page.
 
+[![Git as a logbook: the page from 2 September with the three secrets is still bound in, after the page from 9 September that says deleted. git show opens the old page. Every clone is a full copy.](assets/02-logbook.svg)](assets/02-logbook.svg){ title="Open the picture in full size" }
+
 Now a second surprise. The commit message says the config was *moved* out of the code. Search the
 project **as it is today**:
 
@@ -79,6 +83,8 @@ git grep -n "notesapp_pg_pw_2024"
 !!! danger "Checkpoint — moved, not gone"
     On an untouched NotesApp: **4 lines in 3 files** (`docker-compose.yml` twice, `web/Dockerfile`,
     `web/app.py`). The password was never changed. It was only copied to new places.
+
+[![The same password on four sticky notes in three files: docker-compose.yml lines 7 and 25, web/Dockerfile line 17, web/app.py line 28](assets/03-four-notes.svg)](assets/03-four-notes.svg){ title="Open the picture in full size" }
 
 Last: your own secret. In class 7 you made a strong `JWT_SECRET`. Where is it?
 
@@ -108,6 +114,10 @@ git grep -n "JWT_SECRET" -- docker-compose.yml
 
 Removing the old secrets from Git history is hard, and it does not reach the copies other people
 already have. So we do the thing that always works: **make the old secrets useless.**
+
+Here is where everything will live when you are done:
+
+[![docker-compose.yml in Git holds only the names of the secrets. The .env file on your machine holds the real values and is never committed. docker compose up puts them together inside the running app.](assets/04-names-and-values.svg)](assets/04-names-and-values.svg){ title="Open the picture in full size" }
 
 **2a. Make three new secrets.** Run this three times and keep the three values:
 
@@ -178,6 +188,8 @@ docker compose exec web python -c "import psycopg2; psycopg2.connect(host='db', 
     notebook. The key on it opens nothing. Log in to the app in your browser: it still works.
     (Everyone was logged out — the session key changed. That is normal.)
 
+[![The old key from the Git page is refused by the database, because the lock was changed with ALTER USER. The new key from .env opens it.](assets/05-old-key-new-lock.svg)](assets/05-old-key-new-lock.svg){ title="Open the picture in full size" }
+
 !!! warning "Other keys from classes 3 and 4"
     If you put an encryption key (class 3) or an HMAC key (class 4) in `docker-compose.yml`, move
     them to `.env` too. **Do not change the value of your class 3 encryption key today**: your old
@@ -213,16 +225,11 @@ docker compose exec web ls -l /app/config.env /app/backups/
 -rwxrwxrwx 1 root root 81 … users_backup.sql
 ```
 
-Read the first ten characters like this:
+Read the ten characters in groups of three:
 
-| Characters | Who | `/app/config.env` |
-|---|---|---|
-| 2–4 | the **owner** (`root`) | `rw-` read, write |
-| 5–7 | the **group** | `rw-` read, write |
-| 8–10 | **everyone else** | `rw-` read, write |
+[![The ten characters of ls -l: file type, then three for the owner, three for the group, three for everyone else. Before: rw-rw-rw-, everyone can read and change config.env. After: rw-r-----, only the owner writes app.log.](assets/06-nine-letters.svg)](assets/06-nine-letters.svg){ title="Open the picture in full size" }
 
-`r` = read, `w` = write, `x` = run. So **every user** in the container can read **and change**
-these files. Open them:
+So **every user** in the container can read **and change** these two files. Open them:
 
 ```bash
 docker compose exec web cat /app/config.env /app/backups/users_backup.sql
@@ -313,6 +320,10 @@ And the app still does its job. In your browser: log in as **alice** and see the
 
 !!! success "Checkpoint — still works"
     All three work. The app never needed root, the open files, or the socket.
+
+The whole hour, in one picture:
+
+[![Before: the app is root, with two open password files, a tunnel to the Docker engine and to your project folder. One bug gives Eve everything. After: the app is notesapp, with one log file and no tunnel. One bug gives Eve one small user inside the container.](assets/07-before-after.svg)](assets/07-before-after.svg){ title="Open the picture in full size" }
 
 ---
 

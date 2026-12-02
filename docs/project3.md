@@ -146,13 +146,9 @@ and **what do they get** (one thing, everybody's data or money, the whole server
 At the end of `AUDIT.md`, write three sentences about **the most severe flaw**: which one, why it
 is the worst, and how you fixed it.
 
-## Step 4 — Fix, on a branch called `fixed`
+## Step 4 — Fix, on `main`
 
-```bash
-git switch -c fixed
-```
-
-- Leave the `main` branch as it is. All your work goes on `fixed`.
+- Work on the `main` branch of your fork. Commit and push often.
 - **One commit per flaw.** Put the short commit id in the last column of your table.
 - After each fix, rebuild and test: `docker compose up --build`.
 - A fix is good when **the attack fails and the app still works**. A fix that breaks the app is
@@ -161,7 +157,7 @@ git switch -c fixed
   A flaw you found and proved counts.
 
 !!! warning "Keep these as they are"
-    I test every group's `fixed` branch with a script. The script needs:
+    I test every group's `main` branch with a script. The script needs:
 
     - the ports **8081** and **5433**,
     - the account **`alice` / `alicepw`**,
@@ -171,11 +167,11 @@ git switch -c fixed
 
 ## What you hand in
 
-Everything is in your group's fork, on the branch `fixed`:
+Everything is in your group's fork, on the `main` branch:
 
 - `AUDIT.md`: the group table, one row per flaw, the three sentences at the end.
 - The fixes: one commit per flaw.
-- `git push origin fixed` before **Tuesday 15 December, 23:59**.
+- `git push` before **Tuesday 15 December, 23:59**. Your hand-in is the **last commit on `main`**.
 
 You do not send me a link. I can see the list of forks on GitHub, and your `AUDIT.md` tells me who
 is in the group.
@@ -185,7 +181,7 @@ is in the group.
 | Date | What |
 |---|---|
 | **Thu 3 Dec** | Launch in class. Groups are made. Fork and run the app. |
-| **Tue 15 Dec, 23:59** | Hand-in. I grade the last commit on `fixed` before this time. |
+| **Tue 15 Dec, 23:59** | Hand-in. I grade the last commit on `main` before this time. |
 | **Wed 16 Dec** | **Paper quiz**, alone, at the start of class. Then the first groups present. |
 | **Thu 17 Dec** | The other groups present. Then I show all 12 flaws. |
 
@@ -203,7 +199,7 @@ For the project, I look at three things:
 
 - **The audit table.** Real flaws, with an attack that works when I repeat it, and a severity
   that makes sense.
-- **The fixed branch.** For each flaw: the attack fails, and the app still works.
+- **The fixes.** For each flaw: the attack fails, and the app still works.
 - **The presentation.** Clear, short, and everybody speaks.
 
 ## The paper quiz

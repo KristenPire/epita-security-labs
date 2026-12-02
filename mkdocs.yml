@@ -65,3 +65,4 @@ nav:
   - "Class 13 — Brute force & rate limiting":
       - "Lab — Count the tries": class13/count-the-tries.md
   - "Project 2 — Password manager": project2.md
+  - "Project 3 — Audit CanteenCard": project3.md

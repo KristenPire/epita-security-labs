@@ -64,5 +64,7 @@ nav:
       - "Lab — Change the locks, take back the keys": class12/secrets-permissions-docker.md
   - "Class 13 — Brute force & rate limiting":
       - "Lab — Count the tries": class13/count-the-tries.md
+  - "Class 15 — Build with an AI":
+      - "Lab — The Wall: your AI builds, you prove": class15/the-wall.md
   - "Project 2 — Password manager": project2.md
   - "Project 3 — Audit CanteenCard": project3.md

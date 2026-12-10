@@ -19,3 +19,4 @@ speaker notes. Labs for each class are in the left menu.
 | 12 | Secrets, permissions & Docker | [PDF](decks/class12-secrets-permissions-docker.pdf){:download} |
 | 13 | Brute force & rate limiting | [PDF](decks/class13-brute-force-rate-limiting.pdf){:download} |
 | 14 | How to audit an app (Project 3 launch) | [PDF](decks/class14-how-to-audit.pdf){:download} |
+| 15 | The Wall: your AI builds, you prove | [PDF](decks/class15-the-wall.pdf){:download} |

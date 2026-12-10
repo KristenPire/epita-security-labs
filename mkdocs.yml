@@ -66,5 +66,7 @@ nav:
       - "Lab — Count the tries": class13/count-the-tries.md
   - "Class 15 — Build with an AI":
       - "Lab — The Wall: your AI builds, you prove": class15/the-wall.md
+  - "Class 16 — Personal data":
+      - "Lab — The Wall remembers: hearts": class16/hearts.md
   - "Project 2 — Password manager": project2.md
   - "Project 3 — Audit CanteenCard": project3.md

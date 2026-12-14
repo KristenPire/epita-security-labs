@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200" width="960" height="200" role="img" aria-labelledby="t">
+  <title id="t">The lab in six steps: count, the delivery, find the crate, the autopsy, stop it at the door, seal your build</title>
+  <style>
+    text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;fill:#0a1c2e}
+    .t{font-size:15px;font-weight:700}
+    .s{font-size:12px;fill:#45647c}
+    .n{font-size:12px;font-weight:700;fill:#00709a}
+  </style>
+  <rect x="1" y="1" width="958" height="198" rx="14" fill="#f3f7fa" stroke="#c6d8e5"/>
+  <g stroke="#00a8e3" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M157 100 H167 M162 95 L167 100 L162 105"/>
+    <path d="M315 100 H325 M320 95 L325 100 L320 105"/>
+    <path d="M473 100 H483 M478 95 L483 100 L478 105"/>
+    <path d="M631 100 H641 M636 95 L641 100 L636 105"/>
+    <path d="M789 100 H799 M794 95 L799 100 L794 105"/>
+  </g>
+
+  <!-- 1 · Count -->
+  <rect x="12" y="20" width="142" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(32,36)">
+    <rect x="0" y="4" width="28" height="40" rx="3" fill="#fff" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M6 16 H22 M6 27 H22" stroke="#0a1c2e" stroke-width="2.5" stroke-linecap="round"/>
+    <g fill="#e3f3fb" stroke="#0a1c2e" stroke-width="2">
+      <rect x="44" y="30" width="14" height="13"/><rect x="60" y="30" width="14" height="13"/><rect x="76" y="30" width="14" height="13"/>
+      <rect x="44" y="15" width="14" height="13"/><rect x="60" y="15" width="14" height="13"/><rect x="76" y="15" width="14" height="13"/>
+      <rect x="52" y="0" width="14" height="13"/><rect x="68" y="0" width="14" height="13"/>
+    </g>
+  </g>
+  <text x="83" y="118" text-anchor="middle" class="t">1 · Count</text>
+  <text x="83" y="139" text-anchor="middle" class="s">2 lines, 8 libraries</text>
+  <text x="83" y="163" text-anchor="middle" class="n">≈ 4 min</text>
+
+  <!-- 2 · The delivery: a slice of pizza -->
+  <rect x="170" y="20" width="142" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(213,34)">
+    <path d="M28 2 L54 50 H2 Z" fill="#ffd54f" stroke="#0a1c2e" stroke-width="2.5" stroke-linejoin="round"/>
+    <path d="M6 42 Q28 30 50 42" fill="none" stroke="#b3261e" stroke-width="3"/>
+    <circle cx="28" cy="24" r="4" fill="#b3261e"/><circle cx="20" cy="38" r="3.5" fill="#b3261e"/><circle cx="36" cy="37" r="3.5" fill="#b3261e"/>
+  </g>
+  <text x="241" y="118" text-anchor="middle" class="t">2 · The delivery</text>
+  <text x="241" y="139" text-anchor="middle" class="s">your wall changes</text>
+  <text x="241" y="163" text-anchor="middle" class="n">≈ 4 min</text>
+
+  <!-- 3 · Find the crate: a magnifier over crates -->
+  <rect x="328" y="20" width="142" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(366,36)">
+    <g fill="#e3f3fb" stroke="#0a1c2e" stroke-width="2">
+      <rect x="0" y="26" width="18" height="16"/><rect x="20" y="26" width="18" height="16"/><rect x="40" y="26" width="18" height="16"/>
+    </g>
+    <circle cx="42" cy="16" r="13" fill="#fff" stroke="#0a1c2e" stroke-width="3"/>
+    <path d="M52 26 L64 40" stroke="#0a1c2e" stroke-width="4" stroke-linecap="round"/>
+    <text x="42" y="22" text-anchor="middle" class="t">?</text>
+  </g>
+  <text x="399" y="118" text-anchor="middle" class="t">3 · Find the crate</text>
+  <text x="399" y="139" text-anchor="middle" class="s">check ten seals</text>
+  <text x="399" y="163" text-anchor="middle" class="n">≈ 4 min</text>
+
+  <!-- 4 · The autopsy: an open crate, two sheets -->
+  <rect x="486" y="20" width="142" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(524,34)">
+    <rect x="0" y="6" width="28" height="40" rx="3" fill="#fff" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M6 16 H22 M6 25 H22 M6 34 H22" stroke="#0a1c2e" stroke-width="2" stroke-linecap="round"/>
+    <rect x="38" y="6" width="28" height="40" rx="3" fill="#fff" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M44 16 H60 M44 34 H60" stroke="#0a1c2e" stroke-width="2" stroke-linecap="round"/>
+    <path d="M44 25 H60" stroke="#b3261e" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="557" y="118" text-anchor="middle" class="t">4 · The autopsy</text>
+  <text x="557" y="139" text-anchor="middle" class="s">read what changed</text>
+  <text x="557" y="163" text-anchor="middle" class="n">≈ 5 min</text>
+
+  <!-- 5 · At the door: a crate refused -->
+  <rect x="644" y="20" width="142" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(684,32)">
+    <rect x="4" y="14" width="44" height="38" fill="#e3f3fb" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M4 27 H48" stroke="#0a1c2e" stroke-width="2"/>
+    <circle cx="48" cy="15" r="14" fill="#fff" stroke="#b3261e" stroke-width="3"/>
+    <path d="M42 9 L54 21 M54 9 L42 21" stroke="#b3261e" stroke-width="3.5" stroke-linecap="round"/>
+  </g>
+  <text x="715" y="118" text-anchor="middle" class="t">5 · At the door</text>
+  <text x="715" y="139" text-anchor="middle" class="s">pip refuses it</text>
+  <text x="715" y="163" text-anchor="middle" class="n">≈ 3 min</text>
+
+  <!-- 6 · Seal your build: a list with a padlock -->
+  <rect x="802" y="20" width="146" height="160" rx="12" fill="#fff" stroke="#c6d8e5"/>
+  <g transform="translate(842,32)">
+    <rect x="2" y="4" width="40" height="48" rx="3" fill="#fff" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M9 14 H35 M9 22 H35 M9 30 H35 M9 38 H26" stroke="#0a1c2e" stroke-width="2" stroke-linecap="round"/>
+    <rect x="34" y="32" width="26" height="20" rx="4" fill="#e3f3fb" stroke="#0a1c2e" stroke-width="2.5"/>
+    <path d="M40 32 V27 a7 7 0 0 1 14 0 V32" fill="none" stroke="#0a1c2e" stroke-width="2.5"/>
+  </g>
+  <text x="875" y="118" text-anchor="middle" class="t">6 · Seal your build</text>
+  <text x="875" y="139" text-anchor="middle" class="s">your own lock file</text>
+  <text x="875" y="163" text-anchor="middle" class="n">≈ 6 min</text>
+</svg>

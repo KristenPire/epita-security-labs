@@ -68,5 +68,7 @@ nav:
       - "Lab — The Wall: your AI builds, you prove": class15/the-wall.md
   - "Class 16 — Personal data":
       - "Lab — The Wall remembers: hearts": class16/hearts.md
+  - "Class 17 — Libraries & the supply chain":
+      - "Lab — One crate is poisoned": class17/one-crate-is-poisoned.md
   - "Project 2 — Password manager": project2.md
   - "Project 3 — Audit CanteenCard": project3.md

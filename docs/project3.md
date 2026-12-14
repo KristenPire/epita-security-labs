@@ -13,7 +13,8 @@ and fixes them. Then each of you answers a **paper quiz** on the code, alone.
     You may use AI for this project. You will anyway, and that is fine.
 
     So the group project is the smaller part of the grade (15). The bigger part (25) is a **paper
-    quiz**: alone, no laptop, no phone, no notes. Every question shows **code from CanteenCard**.
+    quiz**: alone, no laptop, no phone, no notes. Most questions show **code from CanteenCard**.
+    Some questions are on **classes 3, 4 and 6**.
 
     If you read the code, ran the attacks and wrote the fixes **yourself**, the quiz is easy.
     If a tool or a teammate did everything, the quiz is very hard. Use AI to learn faster, not to
@@ -192,7 +193,7 @@ then the fix. All three of you speak.
 
 | Part | Points | Who | What I look for |
 |---|---|---|---|
-| **Paper quiz** | **25** | Alone | You can read CanteenCard's code and say what is wrong, what the attacker gets, and how to fix it |
+| **Paper quiz** | **25** | Alone | You can read CanteenCard's code and say what is wrong, what the attacker gets, and how to fix it. And you know classes 3, 4 and 6. |
 | **Project** | **15** | Group | See below |
 
 For the project, I look at three things:
@@ -206,8 +207,12 @@ For the project, I look at three things:
 
 - **Wednesday 16 December**, at the start of class. Be on time.
 - On paper. Alone. **No laptop, no phone, no notes.**
-- Multiple choice. The questions show **real code from CanteenCard** and ask, for example: what is
-  the flaw here? Which line must change? Is this code safe, and why? What does the attacker get?
+- Multiple choice, 25 questions, 35 minutes. One of them is a gift.
+- **15 questions show real code from CanteenCard** and ask, for example: what is the flaw here?
+  Which line must change? Is this code safe, and why? What does the attacker get?
+- **9 questions are on the course**: class 3 (symmetric encryption), class 4 (hashing, integrity,
+  asymmetric encryption) and class 6 (authentication: sessions, JWT, MFA). Read these three decks
+  again: [Slides](slides.md).
 - The best preparation: do the project yourself. Read every function of `web/app.py` at least
   once. For every row of your table, be able to explain the attack and the fix without your
   teammates.
